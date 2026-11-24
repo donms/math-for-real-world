@@ -1,0 +1,12 @@
+{
+  "pages": 250000,
+  "lines": 17000000,
+  "files": 175187,
+  "lines_per_page": 68.0,
+  "read_hours": 25000,
+  "read_years": 12.5,
+  "book_equiv": 833,
+  "kernel_min": 27.7,
+  "kernel2_min": 3.25,
+  "axioms": 3
+}

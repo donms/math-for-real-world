@@ -1,0 +1,30 @@
+{
+  "n_zeros": 600,
+  "first": 14.134725,
+  "last": 939.024,
+  "max_re_dev": 0.0,
+  "count_vs_rm": [
+    {
+      "T": 100,
+      "actual": 29,
+      "predicted": 29.0
+    },
+    {
+      "T": 300,
+      "actual": 138,
+      "predicted": 137.71
+    },
+    {
+      "T": 500,
+      "actual": 269,
+      "predicted": 269.59
+    },
+    {
+      "T": 900,
+      "actual": 569,
+      "predicted": 568.75
+    }
+  ],
+  "spacing_mean": 1.0021,
+  "note": "只验证了前 600 个；文献称已验到 10^13，本文未复现"
+}

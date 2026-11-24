@@ -1,0 +1,47 @@
+{
+  "psi_samples": 2000000,
+  "fitted_exponent": 0.4969,
+  "envelope_exponent": 0.5196,
+  "rh_exponent": 0.5,
+  "elementary_exponent": 1.0,
+  "samples": {
+    "1000": {
+      "abs_err": 3.32,
+      "over_sqrt": 0.105
+    },
+    "10000": {
+      "abs_err": 13.4,
+      "over_sqrt": 0.134
+    },
+    "100000": {
+      "abs_err": 51.56,
+      "over_sqrt": 0.163
+    },
+    "1000000": {
+      "abs_err": 413.4,
+      "over_sqrt": 0.413
+    },
+    "2000000": {
+      "abs_err": 115.05,
+      "over_sqrt": 0.081
+    }
+  },
+  "zero_free": {
+    "1e3": {
+      "bound": 0.8552,
+      "gap_to_half": 0.3552
+    },
+    "1e6": {
+      "bound": 0.9276,
+      "gap_to_half": 0.4276
+    },
+    "1e9": {
+      "bound": 0.9517,
+      "gap_to_half": 0.4517
+    },
+    "1e12": {
+      "bound": 0.9638,
+      "gap_to_half": 0.4638
+    }
+  }
+}
