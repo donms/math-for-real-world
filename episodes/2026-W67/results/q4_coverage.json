@@ -1,0 +1,29 @@
+{
+  "period_min": 92.21,
+  "half_arc_deg": 15.16,
+  "per_pass_min": 7.77,
+  "total_min": 210.0,
+  "by_stations": [
+    {
+      "stations": 1,
+      "visible_min": 15.5,
+      "share": 7.4
+    },
+    {
+      "stations": 3,
+      "visible_min": 46.6,
+      "share": 22.2
+    },
+    {
+      "stations": 5,
+      "visible_min": 77.7,
+      "share": 37.0
+    },
+    {
+      "stations": 8,
+      "visible_min": 124.3,
+      "share": 59.2
+    }
+  ],
+  "note": "每站按 2.28 圈内最多 2 次过境估算（③）"
+}

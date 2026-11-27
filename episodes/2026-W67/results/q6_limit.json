@@ -1,0 +1,51 @@
+{
+  "period_min": 92.21,
+  "laps_to_hours": [
+    {
+      "laps": 1,
+      "hours": 1.54
+    },
+    {
+      "laps": 2,
+      "hours": 3.07
+    },
+    {
+      "laps": 3,
+      "hours": 4.61
+    },
+    {
+      "laps": 4,
+      "hours": 6.15
+    },
+    {
+      "laps": 5,
+      "hours": 7.68
+    }
+  ],
+  "floor_2laps_hours": 3.074,
+  "shenzhou_hours": 3.5,
+  "extra_min_over_2laps": 25.6,
+  "plane_change_ms": [
+    {
+      "di_deg": 0.5,
+      "dv_ms": 67.0
+    },
+    {
+      "di_deg": 1.0,
+      "dv_ms": 134.0
+    },
+    {
+      "di_deg": 2.0,
+      "dv_ms": 268.0
+    },
+    {
+      "di_deg": 3.0,
+      "dv_ms": 402.0
+    },
+    {
+      "di_deg": 5.0,
+      "dv_ms": 669.8
+    }
+  ],
+  "hohmann_total_ms": 110.2
+}

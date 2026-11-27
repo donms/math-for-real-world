@@ -1,0 +1,36 @@
+{
+  "transfer_min": 45.14,
+  "target_deg_during": 176.22,
+  "lead_deg": 3.78,
+  "window_sec": 58.1,
+  "tolerance_table": [
+    {
+      "tol_deg": 0.5,
+      "window_min": 0.26
+    },
+    {
+      "tol_deg": 1.0,
+      "window_min": 0.51
+    },
+    {
+      "tol_deg": 2.0,
+      "window_min": 1.02
+    },
+    {
+      "tol_deg": 3.8,
+      "window_min": 1.95
+    },
+    {
+      "tol_deg": 5.0,
+      "window_min": 2.56
+    },
+    {
+      "tol_deg": 10.0,
+      "window_min": 5.12
+    },
+    {
+      "tol_deg": 20.0,
+      "window_min": 10.25
+    }
+  ]
+}

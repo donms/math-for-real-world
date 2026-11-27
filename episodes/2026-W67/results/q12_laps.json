@@ -1,0 +1,40 @@
+{
+  "period_min": 92.21,
+  "plans": [
+    {
+      "name": "早期方案",
+      "minutes": 2880,
+      "label": "2 天",
+      "laps": 31.23
+    },
+    {
+      "name": "上一代",
+      "minutes": 390,
+      "label": "6.5 小时",
+      "laps": 4.23
+    },
+    {
+      "name": "神舟二十四号",
+      "minutes": 210,
+      "label": "3.5 小时",
+      "laps": 2.28
+    },
+    {
+      "name": "联盟 MS-17",
+      "minutes": 183,
+      "label": "3 小时 03 分",
+      "laps": 1.98
+    }
+  ],
+  "hohmann": {
+    "transfer_sma": 6666.0,
+    "minutes": 45.14,
+    "dv1_ms": 55.3,
+    "dv2_ms": 54.91,
+    "dv_total_ms": 110.21
+  },
+  "catchup": {
+    "dt_1.5min_laps": 30.7,
+    "dt_1.5min_hours": 47.2
+  }
+}
