@@ -1,0 +1,39 @@
+{
+  "bits": 2048,
+  "rows": [
+    {
+      "alpha": 0.5,
+      "coeff": 44.08,
+      "log10_at_1_92": 84.6,
+      "c_needed": 0.45
+    },
+    {
+      "alpha": 0.3333,
+      "coeff": 18.3,
+      "log10_at_1_92": 35.1,
+      "c_needed": 1.09
+    },
+    {
+      "alpha": 0.25,
+      "coeff": 11.79,
+      "log10_at_1_92": 22.6,
+      "c_needed": 1.7
+    },
+    {
+      "alpha": 0.2,
+      "coeff": 9.05,
+      "log10_at_1_92": 17.4,
+      "c_needed": 2.21
+    },
+    {
+      "alpha": 0.1667,
+      "coeff": 7.59,
+      "log10_at_1_92": 14.6,
+      "c_needed": 2.63
+    }
+  ],
+  "gain_const_10pct": 3.5,
+  "gain_alpha_third_to_quarter": 12.5,
+  "ratio": 3.56,
+  "note": "log10 L = c·(ln N)^α·(ln ln N)^(1−α)/ln10；目标 10^20 次操作"
+}
