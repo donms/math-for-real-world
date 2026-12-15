@@ -1,0 +1,18 @@
+[
+  {
+    "file": "data/raw/mof_2026_31_announcement.html",
+    "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+    "status": 200,
+    "bytes": 28308,
+    "sha256": "59104cc338cee6d84d3ace751a18962a1744f9b87d33fcbc656cf0dc3efa9335",
+    "checked_at_utc": "2026-12-14T14:29:01.430730+00:00"
+  },
+  {
+    "file": "data/raw/mof_2026_31_qa.html",
+    "url": "http://m.mof.gov.cn/zcjd/202612/t20261214_4006482.htm",
+    "status": 200,
+    "bytes": 12436,
+    "sha256": "a2547046ecbcc1c412d913886c8156b01c97d8db55c0d3e4064f4a1d46cf6ab9",
+    "checked_at_utc": "2026-12-14T14:29:01.606833+00:00"
+  }
+]

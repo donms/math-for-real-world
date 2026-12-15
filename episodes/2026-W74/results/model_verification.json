@@ -1,0 +1,6 @@
+{
+  "cases": 84,
+  "max_abs_error_wan_yuan": 9.6163404350591e-07,
+  "tolerance": 1e-05,
+  "all_passed": true
+}
