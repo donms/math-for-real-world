@@ -1,0 +1,4 @@
+key,label,pressure_low_gpa,pressure_high_gpa,onset_low_k,onset_high_k,zero_cool_high_k,zero_warm_high_k,structure,zero_note
+jlu_liu,吉大刘广韬团队,195.0,268.0,270.0,,262.0,287.0,六方 LaSc2H24（理论预测后实验合成，13组样品重复）,摘要：降温零电阻最高262K、升温最高287K
+jlu_huang,吉大黄晓丽团队,187.0,272.0,270.0,,236.0,,立方三元 La–Sc–H；上临界场金兹堡–朗道外推约130 T,摘要：最高零电阻温度约236K
+mpsd,马普/中科院等国际团队,240.0,260.0,258.0,267.0,243.0,,LaSc2前驱体原位FIB制备与转移，La–Sc–H高压合成,起始258–267 K；零电阻最高约243 K

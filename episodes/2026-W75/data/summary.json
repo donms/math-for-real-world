@@ -1,0 +1,90 @@
+{
+  "conversions": {
+    "k_to_c_offset": 273.15,
+    "270K_celsius": -3.1499999999999773,
+    "273K_celsius": -0.14999999999997726,
+    "room20K": 293.15,
+    "room25K": 298.15,
+    "gap_to_20C_K": 23.149999999999977,
+    "gap_to_25C_K": 28.149999999999977,
+    "270_over_room25K": 0.9055844373637432,
+    "gpa_to_atm": 9869.232667160128,
+    "pressure_187GPa_atm": 1845546.5087589438,
+    "pressure_195GPa_atm": 1924500.3700962248,
+    "pressure_272GPa_atm": 2684431.285467555,
+    "pressure_range_all_GPa": [
+      187.0,
+      272.0
+    ],
+    "pressure_range_all_atm": [
+      1845546.5087589438,
+      2684431.285467555
+    ],
+    "mariana_approx_GPa": 0.11,
+    "pressure_over_mariana_at_187": 1700.0,
+    "pressure_over_mariana_at_272": 2472.7272727272725
+  },
+  "isotope": {
+    "TH_K": 270.0,
+    "drop_K": 72.0,
+    "TD_K": 198.0,
+    "mass_ratio_D_over_H": 1.99846373498327,
+    "alpha_eff": 0.4479555835743815,
+    "bcs_alpha_harmonic": 0.5,
+    "bcs_predicted_drop_K": 79.00780132956567,
+    "ratio_alpha_to_half": 0.895911167148763
+  },
+  "isotope_range_onset270_to273": {
+    "alpha_min": 0.4421956708657249,
+    "alpha_max": 0.4479555835743815
+  },
+  "reports": [
+    {
+      "key": "jlu_liu",
+      "label": "吉大刘广韬团队",
+      "pressure_low_gpa": 195.0,
+      "pressure_high_gpa": 268.0,
+      "onset_low_k": 270.0,
+      "onset_high_k": null,
+      "onset_note": ">270 K",
+      "zero_cool_high_k": 262.0,
+      "zero_warm_high_k": 287.0,
+      "zero_note": "摘要：降温零电阻最高262K、升温最高287K",
+      "structure": "六方 LaSc2H24（理论预测后实验合成，13组样品重复）",
+      "onset_to_zero_gap_K": 8.0
+    },
+    {
+      "key": "jlu_huang",
+      "label": "吉大黄晓丽团队",
+      "pressure_low_gpa": 187.0,
+      "pressure_high_gpa": 272.0,
+      "onset_low_k": 270.0,
+      "onset_high_k": null,
+      "onset_note": ">270 K（校方新闻写到约273 K）",
+      "zero_cool_high_k": 236.0,
+      "zero_warm_high_k": null,
+      "zero_note": "摘要：最高零电阻温度约236K",
+      "structure": "立方三元 La–Sc–H；上临界场金兹堡–朗道外推约130 T",
+      "onset_to_zero_gap_K": 34.0
+    },
+    {
+      "key": "mpsd",
+      "label": "马普/中科院等国际团队",
+      "pressure_low_gpa": 240.0,
+      "pressure_high_gpa": 260.0,
+      "onset_low_k": 258.0,
+      "onset_high_k": 267.0,
+      "onset_note": "258–267 K（最高零电阻约243 K）",
+      "zero_cool_high_k": 243.0,
+      "zero_warm_high_k": null,
+      "zero_note": "起始258–267 K；零电阻最高约243 K",
+      "structure": "LaSc2前驱体原位FIB制备与转移，La–Sc–H高压合成",
+      "onset_to_zero_gap_K": 15.0
+    }
+  ],
+  "notes": [
+    "270K arises from rounded onset scale reported as >270K; it is not one universal zero-resistance temperature.",
+    "Isotope alpha uses the reported approximate drop of ~72 K and mass ratio D/H; no uncertainty on 72 K was reported.",
+    "All samples are at high pressure; none of these numbers is ambient-pressure superconductivity."
+  ]
+}

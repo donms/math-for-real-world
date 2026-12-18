@@ -1,0 +1,5 @@
+numpy>=1.26
+Pillow>=10
+reportlab>=4
+pypdf>=4
+scipy>=1.11
