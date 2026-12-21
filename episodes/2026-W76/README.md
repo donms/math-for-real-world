@@ -1,46 +1,39 @@
 # 每天100万亿Token，95%从缓存取：DeepSeek 3FS的成本算术
 
-本仓库对应 **2026-W76** 期：**每天100万亿Token，95%从缓存取——DeepSeek 3FS的成本账，为什么不是省80%？**
+2026-12-18—19，DeepSeek 将开源分布式文件系统 3FS 的 vnext 设为默认，并公开 15 页系统论文（官方 PDF）。本期基于论文正文的公开数字做可复算札记；不是新模型发布，也不是独立审计。
 
-2026年12月18—19日，DeepSeek将开源分布式文件系统3FS的vnext设为GitHub默认，并公开15页系统论文。本期基于论文正文的公开数字做可复算札记：把Token、容量和带宽换成同一种尺度，用两成本模型解释命中率95%→99%为什么只带来约57%输入成本下降。**不是新模型发布，不是独立审计。**
+## 论文报告的核心事实
 
-## 结论
+- DeepSeek 日均服务超过 **100 万亿 Token**。3FS 合计存储约 **1 EiB**，其中约 **100 PiB KV Cache**；专用缓存实例 **300 个存储节点**。
+- 平均读 **6.3 TiB/s**、峰值 **10.8 TiB/s**；平均写 530 GiB/s、峰值 858 GiB/s；单请求取齐 KV Cache 的中位读延迟 **14.7 ms**。
+- 一周生产数据：V4-Flash 命中率高于约 **95.0%**（最低>92.0%），V4-Pro 约 **97.6%**（最低>96.3%）；单日分别高于94.1%、96.2%。观测存活期下界至少2.7天（API）/7.7天（聊天）；满时LRU，不设固定TTL。
+- 至少一半请求上下文 >9K Token，超过10% >150K，有些到1M。聊天复用间隔P99>12h。
+- 论文：命中率95%→99%，用户输入成本约再降 **57%**（引用DeepSeek Models and Pricing的估算）。
+- vnext：纠删码（V4 10+2 EC、V4.1-Flash 4+2 EC）、专用KVCache客户端直走chunk API；KV块约440KiB；适合大块高吞吐随机I/O，不适合海量小文件高频增删。
 
-- 论文报告DeepSeek日均服务超过 **100万亿Token**；3FS合计存储约 **1EiB**，其中约 **100PiB** 是KV Cache；专用缓存实例 **300个存储节点**。
-- 平均读 **6.3TiB/s**、峰值 **10.8TiB/s**；单请求取齐KV Cache的中位读延迟 **14.7ms**。一周V4-Flash命中率均约 **95.0%**、V4-Pro约 **97.6%**。命中率观测及TTL是自家生产集群的一周数据，不是独立基准。
-- **换算**：100万亿/日÷86400≈**11.57亿Token/s**；1EiB≈**115.29万TB**（十进制），100PiB≈11.26万TB，占9.765625%；平均读×一天≈531.6PiB/日，是100PiB池容量的五倍多。
-- **两成本示意模型**：设一次未命中重算成本1，命中取数成本α，C(h)=αh+(1−h)。论文说95%→99%成本降约57%，即C(.99)/C(.95)=.43，解得 **α≈0.019776**（命中取数约未命中的1.98%，重算贵约50.6倍）。95%时未命中占总成本 **72.7%**，99%时仍占 **33.8%**；未命中量少80%而总成本只降57%，因为取缓存也有成本。
-- **α、成本占比为说明用的教学模型，不是DeepSeek内部成本**；57%是论文按其Models and Pricing服务定价的估算，未经独立审计。论文的TTL是观测下界，LRU满时淘汰，不是永久保存承诺。
-- 工程：vnext加入纠删码与专用KVCache客户端（chunk API）；V4 10+2 EC、V4.1-Flash 4+2 EC；KV块约440KiB。为AI大块高吞吐随机读优化，不适合海量小文件高频增删。
+## 我们的计算（不是公司披露）
 
-完整推导、敏感性、证据边界见 [知乎长文](zhihu.md) 与 [六页研究札记](output/pdf/deepseek-3fs.pdf)。官方论文：[3FS vnext docs/3fs_paper.pdf](https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf)。
+- 100万亿/86400≈**11.57亿 Token/s**；1EiB≈**115.29万TB**（十进制），100PiB≈11.26万TB，占**9.765625%**。平均读×一天=531.6PiB/日，平均/峰值58.3%。
+- 两成本示意模型：未命中重算成本=1，命中取数成本=α，`C(h)=αh+(1−h)`。设 `C(.99)/C(.95)=.43`，解得 **α≈0.019776**，即命中取数成本≈未命中的1.98%，重算贵≈50.6倍。
+- C(.95)=.06879、C(.99)=.02958（以一次重算成本为1）；命中95%时未命中占总成本72.7%，99%时33.8%。未命中量少80%，总成本只少57%，因为命中取数并非免费，而且95%时取数成本占27.3%。
+- 敏感性：固定95→99，α=0→省80%，α=.02→约57%，α=.05→约47%，α=.1→约37%。
 
-## 目录
-
-```
-episodes/2026-W76/
-  README.md             本期说明
-  model.py              吞吐/容量换算、两成本模型与α反解
-  paper.py              三张图、六页PDF、封面生成
-  verify.py             SciPy独立求根、PDF与数字校验
-  data/                 sources.json、summary.json、cost_sensitivity.csv等
-  figures/              scale.png、cost.png、sensitivity.png
-  output/pdf/           deepseek-3fs.pdf
-  zhihu.md              长文
-  _logs/踩坑.md          纠正的问题与边界
-```
+**以上α及成本占比是解释57%的教学模型，不是DeepSeek内部成本。57%是论文按其服务定价的估算，未独立审计；TTL是观测下界；KV Cache不是可读原文，不是永久记忆。**
 
 ## 复现
 
 ```powershell
-pip install -r requirements.txt
 python model.py
 python paper.py
 python verify.py
+python movie.py douyin xhs bilibili
 ```
 
-`model.py`标出论文报告值与本项目的派生模型。`verify.py`用SciPy独立求α并校验成本比、换算与PDF。音视频与配音脚本为本地传播版，按仓库 `.gitignore` 不提交（`*.mp4`、`*.wav`）；GitHub只保留论文、代码、数据和图。配音使用IndexTTS2与作者授权本机声音，私人模型、参考录音不入库。
+`model.py` → `data/summary.json`, `cost_sensitivity.csv`；`paper.py` →3图、六页PDF、封面；`verify.py` →SciPy独立求根、PDF/媒体检查。视频/配音为本地传播版，私有模型和录音不入库，`tmp/`忽略。
 
-## 来源与诚实性声明
+## 发布回执（2026-12-21）
 
-来源清单见`data/sources.json`。数据来自DeepSeek官方论文、3FS GitHub及IT之家等公开报道；没有使用非公开数据。论文报告值、本项目的教学模型、以及未独立审计的边界必须一起引用；不构成投资建议。
+- GitHub main：[232e4b5](https://github.com/donms/math-for-real-world/commit/232e4b5b70e75f413b8567f18c2e11769b532b28)，公开材料在 `episodes/2026-W76/`。
+- [知乎文章](https://zhuanlan.zhihu.com/p/211842662781418797) 已发布，文末附三张图。
+- [B站成片](https://www.bilibili.com/video/BV1ANSwzHEZu/) 已发布，使用设计封面并声明含AI生成内容。
+- 小红书、抖音发布成功，使用设计封面；小红书1:54、抖音1:34，均上传修正小数读法后的版本。详见仓库发布记录。
