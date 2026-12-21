@@ -1,0 +1,152 @@
+{
+  "inputs": {
+    "tokens_per_day": 100000000000000.0,
+    "total_EiB": 1.0,
+    "cache_PiB": 100.0,
+    "avg_read_TiBps": 6.3,
+    "peak_read_TiBps": 10.8,
+    "avg_write_GiBps": 530.0,
+    "peak_write_GiBps": 858.0,
+    "latency_ms": 14.7,
+    "nodes": 300,
+    "hit_flash_avg": 0.95,
+    "hit_pro_avg": 0.976,
+    "ttl_api_days": 2.7,
+    "ttl_chat_days": 7.7
+  },
+  "conversions": {
+    "tokens_per_second": 1157407407.4074075,
+    "tokens_per_ms": 1157407.4074074074,
+    "tokens_per_hour": 4166666666666.6665,
+    "EiB_bytes": 1.152921504606847e+18,
+    "TiB_in_EiB": 1048576.0,
+    "TB_decimal_in_EiB": 1152921.504606847,
+    "PiB_bytes": 1125899906842624,
+    "cache_TiB": 102400.0,
+    "cache_TB_decimal": 112589.9906842624,
+    "cache_pct_of_total": 9.765625,
+    "avg_read_GiB_per_s": 6451.2,
+    "peak_read_GiB_per_s": 11059.2,
+    "avg_read_TiB_per_day": 544320.0,
+    "avg_read_PiB_per_day": 531.5625,
+    "avg_over_peak": 0.5833333333333333,
+    "peak_over_avg": 1.7142857142857144,
+    "write_read_avg_ratio": 0.08215525793650794,
+    "nodes": 300,
+    "cache_TiB_per_node": 341.3333333333333,
+    "peak_TiB_per_node": 0.036000000000000004,
+    "avg_read_GBps": 6926.9232549888,
+    "latency_ms": 14.7,
+    "ttl_api_days": 2.7,
+    "ttl_chat_days": 7.7,
+    "hit_flash": 0.95,
+    "hit_pro": 0.976,
+    "miss_flash": 0.050000000000000044,
+    "miss_pro": 0.02400000000000002
+  },
+  "cost_model": {
+    "h_low": 0.95,
+    "h_high": 0.99,
+    "reported_reduction": 0.57,
+    "alpha_derived": 0.01977644024075669,
+    "miss_cost_relative_to_hit": 50.56521739130427,
+    "C95_miss_equiv": 0.0687876182287189,
+    "C99_miss_equiv": 0.029578675838349132,
+    "ratio_C99_C95": 0.43000000000000005,
+    "reduction_model": 0.57,
+    "hitcost_share_at95": 0.27312500000000006,
+    "misscost_share_at95": 0.7268749999999999,
+    "hitcost_share_at99": 0.6619186046511629,
+    "misscost_share_at99": 0.33808139534883713,
+    "naive_miss_only_reduction": 0.8,
+    "miss_reduction_from95_to99": 0.8
+  },
+  "cost_sensitivity": [
+    {
+      "alpha": 0,
+      "C95": 0.050000000000000044,
+      "C99": 0.010000000000000009,
+      "reduction": 0.8,
+      "hit_share_at95": 0.0
+    },
+    {
+      "alpha": 0.005,
+      "C95": 0.05475000000000004,
+      "C99": 0.014950000000000008,
+      "reduction": 0.7269406392694064,
+      "hit_share_at95": 0.08675799086757983
+    },
+    {
+      "alpha": 0.01,
+      "C95": 0.059500000000000046,
+      "C99": 0.019900000000000008,
+      "reduction": 0.665546218487395,
+      "hit_share_at95": 0.15966386554621836
+    },
+    {
+      "alpha": 0.01977644024075669,
+      "C95": 0.0687876182287189,
+      "C99": 0.029578675838349132,
+      "reduction": 0.57,
+      "hit_share_at95": 0.27312500000000006
+    },
+    {
+      "alpha": 0.03,
+      "C95": 0.07850000000000004,
+      "C99": 0.039700000000000006,
+      "reduction": 0.4942675159235671,
+      "hit_share_at95": 0.3630573248407641
+    },
+    {
+      "alpha": 0.05,
+      "C95": 0.09750000000000004,
+      "C99": 0.05950000000000001,
+      "reduction": 0.3897435897435899,
+      "hit_share_at95": 0.48717948717948695
+    },
+    {
+      "alpha": 0.1,
+      "C95": 0.14500000000000005,
+      "C99": 0.10900000000000001,
+      "reduction": 0.24827586206896568,
+      "hit_share_at95": 0.6551724137931032
+    },
+    {
+      "alpha": 0.2,
+      "C95": 0.24000000000000005,
+      "C99": 0.20800000000000002,
+      "reduction": 0.13333333333333341,
+      "hit_share_at95": 0.7916666666666665
+    }
+  ],
+  "hit_for_57pct": [
+    {
+      "alpha": 0,
+      "h_for_57pct": 0.9784999999999999
+    },
+    {
+      "alpha": 0.005,
+      "h_for_57pct": 0.9813643216080402
+    },
+    {
+      "alpha": 0.01,
+      "h_for_57pct": 0.9842575757575758
+    },
+    {
+      "alpha": 0.01977644024075669,
+      "h_for_57pct": 0.9899999999999999
+    },
+    {
+      "alpha": 0.03,
+      "h_for_57pct": 0.9961288659793814
+    },
+    {
+      "alpha": 0.05,
+      "h_for_57pct": 1.0085
+    },
+    {
+      "alpha": 0.1,
+      "h_for_57pct": 1.0418333333333334
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-20",
+  "topic": "DeepSeek 3FS vnext：100万亿Token/日的KV Cache存储账本",
+  "sources": [
+    {
+      "id": "paper", "title": "Deployed System: 3FS: A High-Bandwidth Distributed File System for AI Infrastructure", "outlet": "DeepSeek-AI · 3FS vnext docs/3fs_paper.pdf", "date": "2026-12-18/19 (vnext release)", "pages": 15,
+      "url": "https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf",
+      "raw_download": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/3fs_paper.pdf",
+      "facts": ["DeepSeek serves over 100 trillion tokens per day", "3FS stores ~1 EiB of data, including 100 PiB of KV Cache; over 10 TiB/s aggregate KVCache read bandwidth", "Dedicated KV Cache instance: 300 storage nodes; ~100 PiB; average aggregate read 6.3 TiB/s, peak 10.8 TiB/s; average write 530 GiB/s, peak 858 GiB/s; median read latency 14.7 ms", "One-day hit rate above 94.1% V4-Flash and 96.2% V4-Pro; over one week V4-Flash above 92.0% avg ~95.0%, V4-Pro above 96.3% avg 97.6%", "Observed TTL lower bound over week at least 2.7 days API and 7.7 days chatbot", "At least half requests contexts >9K tokens; over 10% exceed 150K; some reach 1M; chatbot block reuse interval P99 >12h; API P999 >13h", "Raising hit rate from 95% to 99% reduces user cost by ~57%, citing DeepSeek Models and Pricing docs [9]", "Dedicated KVCache 10+2 EC for V4 and 4+2 EC for V4.1-Flash; KV block ~440 KiB for V4-Flash; LRU eviction when full; no explicit TTL", "vnext adds erasure coding and a dedicated KVCache client using chunk API instead of metadata/file path"]
+    },
+    {
+      "id": "github", "title": "3FS vnext branch README", "outlet": "deepseek-ai/3FS on GitHub", "date": "2026-12-18/19", "url": "https://github.com/deepseek-ai/3FS/tree/vnext", "facts": ["vnext adds erasure coding support and a dedicated KVCache client accessing storage via chunk API", "MIT licence"]
+    },
+    {
+      "id": "ithome", "title": "DeepSeek更新自研分布式文件系统3FS，首次公开系统论文", "outlet": "IT之家", "date": "2026-12-19", "url": "https://www.ithome.com/1/044/502.htm", "facts": ["Chinese-language summary of vnext release and paper", "15-page system paper", "100 PiB cache, 300 SSD servers, peak 10.8 TiB/s, latency14.7ms, hit95–97.6%, cost95→99 save57%", "tradeoff: not suited for high-frequency many tiny files"]
+    },
+    {
+      "id": "pandaily", "title": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper", "outlet": "Pandaily", "date": "2026-12-19", "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper", "facts": ["English secondary coverage of vnext and paper", "self-reported production figures; caveat against independent audit"]
+    }
+  ]
+}
