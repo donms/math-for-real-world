@@ -1,0 +1,29 @@
+{
+  "bilibili": {
+    "duration_s": 230.55,
+    "frames": 4611,
+    "width": 1280,
+    "height": 720,
+    "cues": 40,
+    "bytes": 7070477,
+    "first_cue_s": 0.15
+  },
+  "xhs": {
+    "duration_s": 169.4,
+    "frames": 3388,
+    "width": 720,
+    "height": 1280,
+    "cues": 48,
+    "bytes": 5224732,
+    "first_cue_s": 0.15
+  },
+  "douyin": {
+    "duration_s": 139.0,
+    "frames": 2780,
+    "width": 720,
+    "height": 1280,
+    "cues": 40,
+    "bytes": 4318594,
+    "first_cue_s": 0.15
+  }
+}

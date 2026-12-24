@@ -1,0 +1,258 @@
+{
+  "survey": {
+    "rri": 5.68,
+    "previous": 5.49,
+    "scale_max": 10,
+    "low_cut": 6,
+    "below6_among_nonretired_pct": 59.01,
+    "previous_below6_pct": 64.88,
+    "general_dimensions": {
+      "responsibility": 7.77,
+      "financial_cognition": 7.63,
+      "financial_understanding": 6.3,
+      "plan_completeness": 4.04,
+      "saving_adequacy": 3.86,
+      "income_confidence": 4.86
+    },
+    "flex_index": 5.43,
+    "flex_gap_pct": {
+      "basic_living": 22.9,
+      "routine_medical": 25.1,
+      "major_illness": 41.6,
+      "disability_care": 43.2
+    }
+  },
+  "deterministic": {
+    "0": {
+      "real_return": 0,
+      "fv": 420000.0,
+      "principal": 420000.0
+    },
+    "0.01": {
+      "real_return": 0.01,
+      "fv": 502627.1086103499,
+      "principal": 420000.0
+    },
+    "0.02": {
+      "real_return": 0.02,
+      "fv": 606413.3508820969,
+      "principal": 420000.0
+    },
+    "0.03": {
+      "real_return": 0.03,
+      "fv": 737281.8452117236,
+      "principal": 420000.0
+    },
+    "0.05": {
+      "real_return": 0.05,
+      "fv": 1112978.9898401801,
+      "principal": 420000.0
+    }
+  },
+  "monte_carlo": {
+    "N": 50000,
+    "mean_real_return": 0.03,
+    "sd_real_return": 0.12,
+    "floor": -0.8,
+    "years": 35,
+    "annual_contribution": 12000.0,
+    "percentiles": {
+      "1": 246848.58043541832,
+      "5": 326643.3832017316,
+      "10": 380224.91329163103,
+      "25": 495526.1047729424,
+      "50": 667704.8744338495,
+      "75": 908390.8914502553,
+      "90": 1210081.4777236704,
+      "95": 1441072.5970086702,
+      "99": 2022990.9744034042
+    },
+    "mean_wealth": 747465.8370736679,
+    "deterministic_annual_3pct": 747311.3312010682,
+    "note": "annual contributions at start of year; iid Normal real returns clipped at -80%; illustrative only"
+  },
+  "drawdown": {
+    "1500": {
+      "monthly_withdrawal": 1500,
+      "annual_withdrawal": 18000,
+      "success_to90": 0.81006,
+      "success_to95": 0.74784,
+      "median_depletion_age_if_fails": 85.0,
+      "first_depletion_percentiles": {
+        "5": 73.0,
+        "25": 80.0,
+        "50": 85.0,
+        "75": 89.0,
+        "95": 93.0
+      },
+      "survival_by_age": {
+        "70": 0.99854,
+        "75": 0.98104,
+        "80": 0.93748,
+        "85": 0.8763,
+        "90": 0.81006,
+        "95": 0.74784
+      }
+    },
+    "2000": {
+      "monthly_withdrawal": 2000,
+      "annual_withdrawal": 24000,
+      "success_to90": 0.64348,
+      "success_to95": 0.56654,
+      "median_depletion_age_if_fails": 82.0,
+      "first_depletion_percentiles": {
+        "5": 71.0,
+        "25": 77.0,
+        "50": 82.0,
+        "75": 88.0,
+        "95": 93.0
+      },
+      "survival_by_age": {
+        "70": 0.99026,
+        "75": 0.93252,
+        "80": 0.83752,
+        "85": 0.73454,
+        "90": 0.64348,
+        "95": 0.56654
+      }
+    },
+    "2500": {
+      "monthly_withdrawal": 2500,
+      "annual_withdrawal": 30000,
+      "success_to90": 0.4882,
+      "success_to95": 0.41566,
+      "median_depletion_age_if_fails": 80.0,
+      "first_depletion_percentiles": {
+        "5": 69.0,
+        "25": 74.0,
+        "50": 80.0,
+        "75": 86.0,
+        "95": 92.0
+      },
+      "survival_by_age": {
+        "70": 0.96854,
+        "75": 0.85378,
+        "80": 0.71122,
+        "85": 0.5879,
+        "90": 0.4882,
+        "95": 0.41566
+      }
+    },
+    "3000": {
+      "monthly_withdrawal": 3000,
+      "annual_withdrawal": 36000,
+      "success_to90": 0.36288,
+      "success_to95": 0.29852,
+      "median_depletion_age_if_fails": 77.0,
+      "first_depletion_percentiles": {
+        "5": 68.0,
+        "25": 73.0,
+        "50": 77.0,
+        "75": 84.0,
+        "95": 92.0
+      },
+      "survival_by_age": {
+        "70": 0.9282,
+        "75": 0.75616,
+        "80": 0.58464,
+        "85": 0.45498,
+        "90": 0.36288,
+        "95": 0.29852
+      }
+    },
+    "4000": {
+      "monthly_withdrawal": 4000,
+      "annual_withdrawal": 48000,
+      "success_to90": 0.19364,
+      "success_to95": 0.15072,
+      "median_depletion_age_if_fails": 74.0,
+      "first_depletion_percentiles": {
+        "5": 66.0,
+        "25": 70.0,
+        "50": 74.0,
+        "75": 80.0,
+        "95": 90.0
+      },
+      "survival_by_age": {
+        "70": 0.80522,
+        "75": 0.55036,
+        "80": 0.37276,
+        "85": 0.26236,
+        "90": 0.19364,
+        "95": 0.15072
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "kind": "monthly_saving",
+      "value": 1000,
+      "median_wealth": 667704.8744338495,
+      "success_to90_spend3000": 0.36288,
+      "expected_shortfall_who_fail_median_age": 77.0
+    },
+    {
+      "kind": "monthly_saving",
+      "value": 1250,
+      "median_wealth": 834631.0930423118,
+      "success_to90_spend3000": 0.51778,
+      "expected_shortfall_who_fail_median_age": 79.0
+    },
+    {
+      "kind": "monthly_saving",
+      "value": 1500,
+      "median_wealth": 1001557.3116507742,
+      "success_to90_spend3000": 0.64348,
+      "expected_shortfall_who_fail_median_age": 80.0
+    },
+    {
+      "kind": "monthly_saving",
+      "value": 2000,
+      "median_wealth": 1335409.748867699,
+      "success_to90_spend3000": 0.81006,
+      "expected_shortfall_who_fail_median_age": 82.0
+    },
+    {
+      "kind": "monthly_saving",
+      "value": 3000,
+      "median_wealth": 2003114.6233015484,
+      "success_to90_spend3000": 0.94406,
+      "expected_shortfall_who_fail_median_age": 84.0
+    },
+    {
+      "kind": "start_age",
+      "value": 25,
+      "median_wealth": 667704.8744338495,
+      "success_to90_spend3000": 0.36288
+    },
+    {
+      "kind": "start_age",
+      "value": 30,
+      "median_wealth": 535144.624844998,
+      "success_to90_spend3000": 0.2156
+    },
+    {
+      "kind": "start_age",
+      "value": 35,
+      "median_wealth": 417807.2965310053,
+      "success_to90_spend3000": 0.09002
+    },
+    {
+      "kind": "retire_age",
+      "value": 65,
+      "median_wealth": 815524.4507963222,
+      "success_to90_spend3000": 0.59648,
+      "saving_years": 40,
+      "draw_years": 25
+    },
+    {
+      "kind": "retire_age",
+      "value": 60,
+      "median_wealth": 667704.8744338495,
+      "success_to90_spend3000": 0.36288,
+      "saving_years": 35,
+      "draw_years": 30
+    }
+  ],
+  "disclaimer": "Monte Carlo parameters are illustrative teaching assumptions, not a forecast or financial advice. Ignores basic pension, medical insurance, housing, taxes, fees, care and other assets; assumes iid returns and fixed real contributions/spending. Ruin probability is model-conditional only."
+}
