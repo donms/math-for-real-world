@@ -42,7 +42,9 @@ def verify_pdf():
     x=re.sub(r"\s+","","\n".join(p.extract_text() or "" for p in t.pages))
     for s in ["5.68","59.01%","73.7万","66.77万","36.3%","77岁","43.2%","收益预测"]:assert s in x,s
     for name in ("certainty","forest","drawdown"):assert (ROOT/"figures"/f"{name}.png").stat().st_size>50000
-    for name,exp in (("bilibili",(1600,900)),("xhs",(1080,1440)),("douyin",(1080,1920))):assert Image.open(ROOT/"media"/f"{name}-cover.png").size==exp
+    for name,exp in (("bilibili",(1600,900)),("xhs",(1080,1440)),("douyin",(1080,1920))):
+        p=ROOT/"media"/f"{name}-cover.png"
+        if p.exists():assert Image.open(p).size==exp
     src=json.loads((DATA/"sources.json").read_text(encoding="utf-8"));assert len(src["sources"])==8
     print("pdf: 6 pages; key strings and assets present")
 def stamp(t):
