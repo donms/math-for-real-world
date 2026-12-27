@@ -1,0 +1,16 @@
+{
+  "illustrative_only": true,
+  "E_Wq_check_min": 0.09144506414051656,
+  "S_total_after_avg_min": 14.976000000000019,
+  "avg_ratio_vs_base": 1.2800000000000016,
+  "p_total_gt15": {
+    "baseline": 0.007706027094390186,
+    "drop_avg": 0.3220130206422238
+  },
+  "peak_1_1": {
+    "baseline_rho": 0.9175319547656141,
+    "after_rho": 1.0426499485972889,
+    "after_stable": false
+  },
+  "all_passed": true
+}

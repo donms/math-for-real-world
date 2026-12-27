@@ -1,0 +1,1005 @@
+{
+  "note": "Illustrative M/M/c model only; c=100 is a stylized equivalent parallel pool, not Shanghai fleet; mu=1/30min, rho0=.83412 and fixed travel=11.6086min chosen illustratively to make baseline total pickup 11.7min and after average-drop total 14.976min. All values model outputs, not observed Shanghai waits except baseline 11.7 is official implied.",
+  "params": {
+    "c0": 100,
+    "mu": 0.03333333333333333,
+    "lambda": 2.7803998629261035,
+    "rho0": 0.834119958877831,
+    "fixed_travel_min": 11.608554935859482,
+    "days": {
+      "2026-12-20": 0.111,
+      "2026-12-21": 0.144,
+      "2026-12-22": 0.116
+    },
+    "avg_drop": 0.1236667
+  },
+  "analytic": {
+    "curve": [
+      {
+        "rho0": 0.4,
+        "0.0": {
+          "rho": 0.4,
+          "erlang_c": 1.2191719203875162e-15,
+          "wq_min": 6.095859601937581e-16,
+          "p_gt_15": 1.1408551165183207e-28
+        },
+        "0.111": {
+          "rho": 0.44943820224719105,
+          "erlang_c": 1.7908557188014234e-11,
+          "wq_min": 1.0964422768171981e-11,
+          "p_gt_15": 4.100584742863233e-22
+        },
+        "0.144": {
+          "rho": 0.4651162790697675,
+          "erlang_c": 1.9625433046326648e-10,
+          "wq_min": 1.279919546499564e-10,
+          "p_gt_15": 2.013938316414286e-20
+        },
+        "0.1236667": {
+          "rho": 0.45454545454545464,
+          "erlang_c": 4.0219634684737255e-11,
+          "wq_min": 2.513727167796079e-11,
+          "p_gt_15": 1.5183453225663846e-21
+        }
+      },
+      {
+        "rho0": 0.5,
+        "0.0": {
+          "rho": 0.5,
+          "erlang_c": 3.260638704275612e-10,
+          "wq_min": 1.956383222565367e-10,
+          "p_gt_15": 4.5283567288908724e-21
+        },
+        "0.111": {
+          "rho": 0.5617977528089888,
+          "erlang_c": 4.307630112946057e-07,
+          "wq_min": 3.3135616253431206e-07,
+          "p_gt_15": 1.4638480791112504e-15
+        },
+        "0.144": {
+          "rho": 0.5813953488372093,
+          "erlang_c": 2.458050735489884e-06,
+          "wq_min": 2.048375612908237e-06,
+          "p_gt_15": 3.743606291298691e-14
+        },
+        "0.1236667": {
+          "rho": 0.5681818181818182,
+          "erlang_c": 7.780940200024163e-07,
+          "wq_min": 6.142847526334867e-07,
+          "p_gt_15": 4.359502403338605e-15
+        }
+      },
+      {
+        "rho0": 0.6,
+        "0.0": {
+          "rho": 0.6,
+          "erlang_c": 1.5324716746239002e-06,
+          "wq_min": 1.1493537559679251e-06,
+          "p_gt_15": 3.1586595434355236e-15
+        },
+        "0.111": {
+          "rho": 0.6741573033707865,
+          "erlang_c": 0.0002931457909578754,
+          "wq_min": 0.0003032542665081469,
+          "p_gt_15": 1.4784739446121892e-10
+        },
+        "0.144": {
+          "rho": 0.6976744186046512,
+          "erlang_c": 0.0009966256123724862,
+          "wq_min": 0.001149952629660561,
+          "p_gt_15": 2.2527021793960317e-09
+        },
+        "0.1236667": {
+          "rho": 0.6818181818181819,
+          "erlang_c": 0.0004452977537469268,
+          "wq_min": 0.00047710473615742165,
+          "p_gt_15": 3.7027787079287936e-10
+        }
+      },
+      {
+        "rho0": 0.7,
+        "0.0": {
+          "rho": 0.7000000000000001,
+          "erlang_c": 0.00045925385471046496,
+          "wq_min": 0.00045925385471046496,
+          "p_gt_15": 1.4048681985533958e-10
+        },
+        "0.111": {
+          "rho": 0.7865168539325843,
+          "erlang_c": 0.01840889039676283,
+          "wq_min": 0.029066669047520262,
+          "p_gt_15": 1.3779391323998165e-06
+        },
+        "0.144": {
+          "rho": 0.813953488372093,
+          "erlang_c": 0.04177639994331494,
+          "wq_min": 0.07833074989371552,
+          "p_gt_15": 1.4014420909290801e-05
+        },
+        "0.1236667": {
+          "rho": 0.7954545454545455,
+          "erlang_c": 0.02440334765454821,
+          "wq_min": 0.04067224609091371,
+          "p_gt_15": 3.0116123531069416e-06
+        }
+      },
+      {
+        "rho0": 0.75,
+        "0.0": {
+          "rho": 0.75,
+          "erlang_c": 0.0036808946200402324,
+          "wq_min": 0.004417073544048278,
+          "p_gt_15": 1.3717417611860222e-08
+        },
+        "0.111": {
+          "rho": 0.8426966292134831,
+          "erlang_c": 0.07711153665829489,
+          "wq_min": 0.16523900712491757,
+          "p_gt_15": 7.031661961489495e-05
+        },
+        "0.144": {
+          "rho": 0.872093023255814,
+          "erlang_c": 0.14940665218995566,
+          "wq_min": 0.40747268779078816,
+          "p_gt_15": 0.0006105908388864456
+        },
+        "0.1236667": {
+          "rho": 0.8522727272727273,
+          "erlang_c": 0.09686279001976453,
+          "wq_min": 0.22352951543022595,
+          "p_gt_15": 0.00014562731485687135
+        }
+      },
+      {
+        "rho0": 0.8,
+        "0.0": {
+          "rho": 0.8,
+          "erlang_c": 0.01964642663435927,
+          "wq_min": 0.029469639951538912,
+          "p_gt_15": 8.919463892837242e-07
+        },
+        "0.111": {
+          "rho": 0.8988764044943821,
+          "erlang_c": 0.23609229687744016,
+          "wq_min": 0.786974322924801,
+          "p_gt_15": 0.0026227485087171646
+        },
+        "0.144": {
+          "rho": 0.930232558139535,
+          "erlang_c": 0.4023886221841922,
+          "wq_min": 2.0119431109209636,
+          "p_gt_15": 0.02003374984313503
+        },
+        "0.1236667": {
+          "rho": 0.9090909090909093,
+          "erlang_c": 0.2837891629714906,
+          "wq_min": 1.0642093611430918,
+          "p_gt_15": 0.005197779829521994
+        }
+      },
+      {
+        "rho0": 0.82,
+        "0.0": {
+          "rho": 0.82,
+          "erlang_c": 0.034802823619596815,
+          "wq_min": 0.05800470603266135,
+          "p_gt_15": 4.2950096445576986e-06
+        },
+        "0.111": {
+          "rho": 0.9213483146067416,
+          "erlang_c": 0.3439029424776516,
+          "wq_min": 1.4738697534756493,
+          "p_gt_15": 0.010384969014061178
+        },
+        "0.144": {
+          "rho": 0.9534883720930233,
+          "erlang_c": 0.5612536026608423,
+          "wq_min": 4.209402019956318,
+          "p_gt_15": 0.07595741528367442
+        },
+        "0.1236667": {
+          "rho": 0.9318181818181819,
+          "erlang_c": 0.40723605489090015,
+          "wq_min": 2.0361802744545034,
+          "p_gt_15": 0.020275089306712523
+        }
+      },
+      {
+        "rho0": 0.85,
+        "0.0": {
+          "rho": 0.85,
+          "erlang_c": 0.07485049597455082,
+          "wq_min": 0.14970099194910164,
+          "p_gt_15": 4.13986394213374e-05
+        },
+        "0.111": {
+          "rho": 0.9550561797752809,
+          "erlang_c": 0.5672746366083842,
+          "wq_min": 4.254559774562883,
+          "p_gt_15": 0.07677227361834225
+        },
+        "0.144": {
+          "rho": 0.9883720930232559,
+          "erlang_c": 0.8741920606051374,
+          "wq_min": 26.225761818154215,
+          "p_gt_15": 0.5302242872343814
+        },
+        "0.1236667": {
+          "rho": 0.965909090909091,
+          "erlang_c": 0.6585375718976622,
+          "wq_min": 6.585375718976645,
+          "p_gt_15": 0.14693959388128425
+        }
+      },
+      {
+        "rho0": 0.87,
+        "0.0": {
+          "rho": 0.8699999999999999,
+          "erlang_c": 0.11798938198961506,
+          "wq_min": 0.27228318920680383,
+          "p_gt_15": 0.00017738986123838876
+        },
+        "0.111": {
+          "rho": 0.9775280898876404,
+          "erlang_c": 0.7630264087053213,
+          "wq_min": 11.445396130579784,
+          "p_gt_15": 0.2807017288335653
+        },
+        "0.144": {
+          "rho": 1.0116279069767442,
+          "erlang_c": null,
+          "wq_min": null
+        },
+        "0.1236667": {
+          "rho": 0.9886363636363636,
+          "erlang_c": 0.875536320256213,
+          "wq_min": 26.26608960768648,
+          "p_gt_15": 0.5310396219273733
+        }
+      }
+    ],
+    "nominal_day_scenarios": {
+      "2026-12-20": {
+        "rho": 0.9372134369413831,
+        "erlang_c": 0.4391516611068664,
+        "wq_min": 2.357648557273399,
+        "p_gt_15": 0.02686549546546959,
+        "capacity_drop": 0.10999999999999999,
+        "day": "2026-12-20",
+        "c_after": 89,
+        "total_pickup_with_fixed_travel_min": 13.96620349313288
+      },
+      "2026-12-21": {
+        "rho": 0.9699069289277106,
+        "erlang_c": 0.6968392911532497,
+        "wq_min": 8.077722379154192,
+        "p_gt_15": 0.1910533590591285,
+        "capacity_drop": 0.14,
+        "day": "2026-12-21",
+        "c_after": 86,
+        "total_pickup_with_fixed_travel_min": 19.686277315013676
+      },
+      "2026-12-22": {
+        "rho": 0.947863589633899,
+        "erlang_c": 0.5149950600647082,
+        "wq_min": 3.367445064140537,
+        "p_gt_15": 0.051943430551216856,
+        "capacity_drop": 0.12,
+        "day": "2026-12-22",
+        "c_after": 88,
+        "total_pickup_with_fixed_travel_min": 14.976000000000019
+      }
+    },
+    "baseline": {
+      "rho": 0.834119958877831,
+      "erlang_c": 0.050563036666828244,
+      "wq_min": 0.0914450641405178,
+      "p_gt_15": 1.2641360678821126e-05,
+      "total_pickup_with_fixed_travel_min": 11.7
+    },
+    "ratio_drop1236_by_rho": {
+      "0.4": {
+        "before": 6.095859601937581e-16,
+        "after": 2.513727167796079e-11,
+        "ratio": 41236.63161463046
+      },
+      "0.5": {
+        "before": 1.956383222565367e-10,
+        "after": 6.142847526334867e-07,
+        "ratio": 3139.899921182043
+      },
+      "0.6": {
+        "before": 1.1493537559679251e-06,
+        "after": 0.00047710473615742165,
+        "ratio": 415.1069535207019
+      },
+      "0.7": {
+        "before": 0.00045925385471046496,
+        "after": 0.04067224609091371,
+        "ratio": 88.56157803303662
+      },
+      "0.75": {
+        "before": 0.004417073544048278,
+        "after": 0.22352951543022595,
+        "ratio": 50.605794357084584
+      },
+      "0.8": {
+        "before": 0.029469639951538912,
+        "after": 1.0642093611430918,
+        "ratio": 36.11205847418297
+      },
+      "0.82": {
+        "before": 0.05800470603266135,
+        "after": 2.0361802744545034,
+        "ratio": 35.10370819408978
+      },
+      "0.85": {
+        "before": 0.14970099194910164,
+        "after": 6.585375718976645,
+        "ratio": 43.99019427483603
+      },
+      "0.87": {
+        "before": 0.27228318920680383,
+        "after": 26.26608960768648,
+        "ratio": 96.46607153457765
+      }
+    }
+  },
+  "montecarlo_no_abandon": {
+    "baseline": {
+      "c": 100,
+      "rho": 0.834119958877831,
+      "mean_min": 0.09081128024985967,
+      "between_seed_se": 0.004258689667281648,
+      "per_seed": [
+        0.10254212383264542,
+        0.08527542865140066,
+        0.09665334906662205,
+        0.078163450295971,
+        0.09142204940265922
+      ],
+      "p_queue_gt15": 6.7034077251985894e-06,
+      "p_queue_gt30": 0.0,
+      "p_total_gt15": 0.007706027094390186,
+      "p_total_gt30": 0.0,
+      "analytic_wq_min": 0.0914450641405178,
+      "analytic_total_mean": 11.7,
+      "analytic_total_gt15": 0.007752205005072272,
+      "analytic_total_gt30": 1.938143473680499e-06
+    },
+    "drop_11.1": {
+      "c": 89,
+      "rho": 0.9372134369413831,
+      "mean_min": 2.467216174427124,
+      "between_seed_se": 0.14719916655295046,
+      "per_seed": [
+        2.750081274112291,
+        2.335066798379114,
+        2.874032189335791,
+        2.2749248122032655,
+        2.1019757981051583
+      ],
+      "p_queue_gt15": 0.02941655938821902,
+      "p_queue_gt30": 0.0010479995911940065,
+      "p_total_gt15": 0.24314428559336937,
+      "p_total_gt30": 0.013457042485945696,
+      "analytic_wq_min": 2.357648557273399,
+      "analytic_total_mean": 13.96620349313288,
+      "analytic_total_gt15": 0.23348811833676747,
+      "analytic_total_gt30": 0.01428384437532843
+    },
+    "drop_11.6": {
+      "c": 88,
+      "rho": 0.947863589633899,
+      "mean_min": 3.5452683325358945,
+      "between_seed_se": 0.2156095243345798,
+      "per_seed": [
+        4.070928259242389,
+        3.274191277036331,
+        4.041101487259618,
+        3.332133740899031,
+        3.007986898242104
+      ],
+      "p_queue_gt15": 0.05740553682002783,
+      "p_queue_gt30": 0.0037932408632384736,
+      "p_total_gt15": 0.3220130206422238,
+      "p_total_gt30": 0.03325168251709808,
+      "analytic_wq_min": 3.367445064140537,
+      "analytic_total_mean": 14.976000000000019,
+      "analytic_total_gt15": 0.3065840200314447,
+      "analytic_total_gt30": 0.03092267671580242
+    },
+    "drop_14.4": {
+      "c": 86,
+      "rho": 0.9699069289277106,
+      "mean_min": 8.49118103116121,
+      "between_seed_se": 0.6600591551055882,
+      "per_seed": [
+        10.512731176679035,
+        7.423912341765954,
+        8.605350422150988,
+        9.161946491881952,
+        6.751964723328119
+      ],
+      "p_queue_gt15": 0.21567237089418198,
+      "p_queue_gt30": 0.05403242028567179,
+      "p_total_gt15": 0.5426864605722155,
+      "p_total_gt30": 0.16382148993830759,
+      "analytic_wq_min": 8.077722379154192,
+      "analytic_total_mean": 19.686277315013676,
+      "analytic_total_gt15": 0.5200815812015411,
+      "analytic_total_gt30": 0.14259146166814696
+    },
+    "drop_avg12.36": {
+      "c": 88,
+      "rho": 0.947863589633899,
+      "mean_min": 3.5452683325358945,
+      "between_seed_se": 0.2156095243345798,
+      "per_seed": [
+        4.070928259242389,
+        3.274191277036331,
+        4.041101487259618,
+        3.332133740899031,
+        3.007986898242104
+      ],
+      "p_queue_gt15": 0.05740553682002783,
+      "p_queue_gt30": 0.0037932408632384736,
+      "p_total_gt15": 0.3220130206422238,
+      "p_total_gt30": 0.03325168251709808,
+      "analytic_wq_min": 3.367445064140537,
+      "analytic_total_mean": 14.976000000000019,
+      "analytic_total_gt15": 0.3065840200314447,
+      "analytic_total_gt30": 0.03092267671580242
+    }
+  },
+  "abandonment": {
+    "patience_mean5_baseline": {
+      "c": 100,
+      "rho": 0.834119958877831,
+      "patience_mean_min": 5,
+      "served_share": 0.9956096551426855,
+      "abandon_rate": 0.004390344857314462,
+      "served_mean_wait": 0.01900563775826003,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 0.6425492523290953,
+      "between_seed_servedmean": 0.0026058725443736264,
+      "rows": [
+        {
+          "n_arrivals": 249783,
+          "served": 248782,
+          "abandoned": 1001,
+          "served_share": 0.9959925215086696,
+          "abandon_rate": 0.004007478491330475,
+          "served_mean_wait": 0.016898468128763337,
+          "served_se": 5.832087892609502e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.627030140391694,
+          "mean_waiting_count": 0.05368546520602318
+        },
+        {
+          "n_arrivals": 250721,
+          "served": 249458,
+          "abandoned": 1263,
+          "served_share": 0.9949625280690488,
+          "abandon_rate": 0.005037471930951137,
+          "served_mean_wait": 0.021919450739636158,
+          "served_se": 6.953308094640917e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.6751933751855195,
+          "mean_waiting_count": 0.07023057306074965
+        },
+        {
+          "n_arrivals": 249389,
+          "served": 248360,
+          "abandoned": 1029,
+          "served_share": 0.9958739158503382,
+          "abandon_rate": 0.004126084149661774,
+          "served_mean_wait": 0.0181989944063806,
+          "served_se": 6.056520034268951e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.6254242414100724,
+          "mean_waiting_count": 0.05737181994644056
+        }
+      ]
+    },
+    "patience_mean5_drop_11.6": {
+      "c": 88,
+      "rho": 0.947863589633899,
+      "patience_mean_min": 5,
+      "served_share": 0.9640358442137843,
+      "abandon_rate": 0.03596415578621565,
+      "served_mean_wait": 0.1585552239022577,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 0.7751501004897338,
+      "between_seed_servedmean": 0.007250459844068907,
+      "rows": [
+        {
+          "n_arrivals": 250474,
+          "served": 241140,
+          "abandoned": 9334,
+          "served_share": 0.9627346550939418,
+          "abandon_rate": 0.037265344906058116,
+          "served_mean_wait": 0.16668969614956386,
+          "served_se": 2.011004526988646e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7795167036823204,
+          "mean_waiting_count": 0.5274618026852956
+        },
+        {
+          "n_arrivals": 250099,
+          "served": 241206,
+          "abandoned": 8893,
+          "served_share": 0.9644420809359494,
+          "abandon_rate": 0.03555791906405063,
+          "served_mean_wait": 0.15620319589828294,
+          "served_se": 1.956926159810462e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7707396679347884,
+          "mean_waiting_count": 0.4947926215198368
+        },
+        {
+          "n_arrivals": 249193,
+          "served": 240454,
+          "abandoned": 8739,
+          "served_share": 0.9649307966114617,
+          "abandon_rate": 0.0350692033885382,
+          "served_mean_wait": 0.15277277965892636,
+          "served_se": 1.9408792496061223e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7751939298520925,
+          "mean_waiting_count": 0.48347963234478636
+        }
+      ]
+    },
+    "patience_mean5_drop_14.4": {
+      "c": 86,
+      "rho": 0.9699069289277106,
+      "patience_mean_min": 5,
+      "served_share": 0.9538208967634142,
+      "abandon_rate": 0.04617910323658586,
+      "served_mean_wait": 0.20240503026131848,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 0.7984360010769727,
+      "between_seed_servedmean": 0.004069266696196685,
+      "rows": [
+        {
+          "n_arrivals": 250120,
+          "served": 238589,
+          "abandoned": 11531,
+          "served_share": 0.9538981288981289,
+          "abandon_rate": 0.046101871101871104,
+          "served_mean_wait": 0.20369639171067103,
+          "served_se": 2.2683485966286954e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7952088171997641,
+          "mean_waiting_count": 0.6418807919220864
+        },
+        {
+          "n_arrivals": 250034,
+          "served": 238695,
+          "abandoned": 11339,
+          "served_share": 0.9546501675772096,
+          "abandon_rate": 0.045349832422790504,
+          "served_mean_wait": 0.19784677740949616,
+          "served_se": 2.2278476619540027e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7897962529721878,
+          "mean_waiting_count": 0.6242272247460104
+        },
+        {
+          "n_arrivals": 249503,
+          "served": 237755,
+          "abandoned": 11748,
+          "served_share": 0.9529143938149041,
+          "abandon_rate": 0.04708560618509597,
+          "served_mean_wait": 0.20567192166378823,
+          "served_se": 2.29151289113332e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.8103029330589661,
+          "mean_waiting_count": 0.6490996288083412
+        }
+      ]
+    },
+    "patience_mean10_baseline": {
+      "c": 100,
+      "rho": 0.834119958877831,
+      "patience_mean_min": 10,
+      "served_share": 0.9970282145452785,
+      "abandon_rate": 0.0029717854547215623,
+      "served_mean_wait": 0.027492545765913402,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 0.8270914400830488,
+      "between_seed_servedmean": 0.002716398827521135,
+      "rows": [
+        {
+          "n_arrivals": 249505,
+          "served": 248770,
+          "abandoned": 735,
+          "served_share": 0.9970541672511573,
+          "abandon_rate": 0.0029458327488427086,
+          "served_mean_wait": 0.027266006614619413,
+          "served_se": 8.746034459810055e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.8680615363816454,
+          "mean_waiting_count": 0.08245544105288201
+        },
+        {
+          "n_arrivals": 250189,
+          "served": 249383,
+          "abandoned": 806,
+          "served_share": 0.9967784355027599,
+          "abandon_rate": 0.0032215644972400865,
+          "served_mean_wait": 0.030315120160117448,
+          "served_se": 8.650341926238374e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.7737827275231037,
+          "mean_waiting_count": 0.0909304943252688
+        },
+        {
+          "n_arrivals": 248912,
+          "served": 248228,
+          "abandoned": 684,
+          "served_share": 0.9972520408819181,
+          "abandon_rate": 0.0027479591180818923,
+          "served_mean_wait": 0.02489651052300335,
+          "served_se": 7.820159824417003e-07,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.8394300563443972,
+          "mean_waiting_count": 0.07504645747381825
+        }
+      ]
+    },
+    "patience_mean10_drop_11.6": {
+      "c": 88,
+      "rho": 0.947863589633899,
+      "patience_mean_min": 10,
+      "served_share": 0.969914936748752,
+      "abandon_rate": 0.030085063251248115,
+      "served_mean_wait": 0.27471203056085003,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 1.0583596626074945,
+      "between_seed_servedmean": 0.009504377418559463,
+      "rows": [
+        {
+          "n_arrivals": 249537,
+          "served": 242028,
+          "abandoned": 7509,
+          "served_share": 0.9699082701162554,
+          "abandon_rate": 0.030091729883744697,
+          "served_mean_wait": 0.2745779009917955,
+          "served_se": 2.959079889331324e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.0841551094359536,
+          "mean_waiting_count": 0.8288174850059493
+        },
+        {
+          "n_arrivals": 250428,
+          "served": 242662,
+          "abandoned": 7766,
+          "served_share": 0.9689890906767614,
+          "abandon_rate": 0.031010909323238616,
+          "served_mean_wait": 0.2842827629036651,
+          "served_se": 3.0219816287518822e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.0460976650493996,
+          "mean_waiting_count": 0.8567772609920354
+        },
+        {
+          "n_arrivals": 248829,
+          "served": 241575,
+          "abandoned": 7254,
+          "served_share": 0.970847449453239,
+          "abandon_rate": 0.029152550546761028,
+          "served_mean_wait": 0.2652754277870895,
+          "served_se": 2.906151615632115e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.04482621333713,
+          "mean_waiting_count": 0.796256453546819
+        }
+      ]
+    },
+    "patience_mean10_drop_14.4": {
+      "c": 86,
+      "rho": 0.9699069289277106,
+      "patience_mean_min": 10,
+      "served_share": 0.9607186365206296,
+      "abandon_rate": 0.0392813634793704,
+      "served_mean_wait": 0.36471052279213945,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 1.10090564666573,
+      "between_seed_servedmean": 0.013983660666600775,
+      "rows": [
+        {
+          "n_arrivals": 250100,
+          "served": 240112,
+          "abandoned": 9988,
+          "served_share": 0.9600639744102359,
+          "abandon_rate": 0.03993602558976409,
+          "served_mean_wait": 0.37638368951953816,
+          "served_se": 3.5189998553796636e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.1220025362103332,
+          "mean_waiting_count": 1.1286755754398239
+        },
+        {
+          "n_arrivals": 249990,
+          "served": 240551,
+          "abandoned": 9439,
+          "served_share": 0.962242489699588,
+          "abandon_rate": 0.037757510300412016,
+          "served_mean_wait": 0.3492123841936758,
+          "served_se": 3.358711482913838e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.0781852946246766,
+          "mean_waiting_count": 1.0464486580681691
+        },
+        {
+          "n_arrivals": 249212,
+          "served": 239206,
+          "abandoned": 10006,
+          "served_share": 0.9598494454520649,
+          "abandon_rate": 0.04015055454793509,
+          "served_mean_wait": 0.36853549466320434,
+          "served_se": 3.4613631500875315e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.1025291091621807,
+          "mean_waiting_count": 1.1022036240398743
+        }
+      ]
+    },
+    "patience_mean20_baseline": {
+      "c": 100,
+      "rho": 0.834119958877831,
+      "patience_mean_min": 20,
+      "served_share": 0.9977444980087479,
+      "abandon_rate": 0.0022555019912521464,
+      "served_mean_wait": 0.044961625737210215,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 1.0668902850535091,
+      "between_seed_servedmean": 0.001968597203877439,
+      "rows": [
+        {
+          "n_arrivals": 250127,
+          "served": 249558,
+          "abandoned": 569,
+          "served_share": 0.9977251556209445,
+          "abandon_rate": 0.0022748443790554396,
+          "served_mean_wait": 0.043538157398744365,
+          "served_se": 1.1979850531442625e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.0754716036679028,
+          "mean_waiting_count": 0.12752487585114314
+        },
+        {
+          "n_arrivals": 250435,
+          "served": 249850,
+          "abandoned": 585,
+          "served_share": 0.9976640645277217,
+          "abandon_rate": 0.002335935472278236,
+          "served_mean_wait": 0.04720818184013872,
+          "served_se": 1.2259306844772115e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 0.9951187837409486,
+          "mean_waiting_count": 0.13752343023607905
+        },
+        {
+          "n_arrivals": 249104,
+          "served": 248567,
+          "abandoned": 537,
+          "served_share": 0.9978442738775772,
+          "abandon_rate": 0.002155726122422763,
+          "served_mean_wait": 0.04413853797274757,
+          "served_se": 1.228582507479572e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.1300804677516756,
+          "mean_waiting_count": 0.12864707977171772
+        }
+      ]
+    },
+    "patience_mean20_drop_11.6": {
+      "c": 88,
+      "rho": 0.947863589633899,
+      "patience_mean_min": 20,
+      "served_share": 0.9754032442821832,
+      "abandon_rate": 0.02459675571781683,
+      "served_mean_wait": 0.47123747054254556,
+      "p_served_gt15": 0.0,
+      "abandon_mean_waited": 1.4668124008467922,
+      "between_seed_servedmean": 0.01448685093948092,
+      "rows": [
+        {
+          "n_arrivals": 249747,
+          "served": 243746,
+          "abandoned": 6001,
+          "served_share": 0.9759716833435437,
+          "abandon_rate": 0.024028316656456335,
+          "served_mean_wait": 0.46619205808423225,
+          "served_se": 4.4692456103917345e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.46488521482262,
+          "mean_waiting_count": 1.3602580618216649
+        },
+        {
+          "n_arrivals": 250313,
+          "served": 243807,
+          "abandoned": 6506,
+          "served_share": 0.9740085413062846,
+          "abandon_rate": 0.02599145869371547,
+          "served_mean_wait": 0.4875723710212363,
+          "served_se": 4.482663257327549e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.4617346180712847,
+          "mean_waiting_count": 1.4264844720749592
+        },
+        {
+          "n_arrivals": 248880,
+          "served": 242964,
+          "abandoned": 5916,
+          "served_share": 0.9762295081967213,
+          "abandon_rate": 0.023770491803278688,
+          "served_mean_wait": 0.4599479825221682,
+          "served_se": 4.412042786957822e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.4738173696464723,
+          "mean_waiting_count": 1.3385545020482732
+        }
+      ]
+    },
+    "patience_mean20_drop_14.4": {
+      "c": 86,
+      "rho": 0.9699069289277106,
+      "patience_mean_min": 20,
+      "served_share": 0.9649295818778438,
+      "abandon_rate": 0.035070418122156125,
+      "served_mean_wait": 0.67164791314559,
+      "p_served_gt15": 4.153945209462688e-06,
+      "abandon_mean_waited": 1.5721406655111398,
+      "between_seed_servedmean": 0.04132949443185728,
+      "rows": [
+        {
+          "n_arrivals": 250388,
+          "served": 241664,
+          "abandoned": 8724,
+          "served_share": 0.9651580746681151,
+          "abandon_rate": 0.03484192533188491,
+          "served_mean_wait": 0.6639187928433546,
+          "served_se": 5.37390892439873e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.598755560026234,
+          "mean_waiting_count": 1.9376979406596213
+        },
+        {
+          "n_arrivals": 250316,
+          "served": 241955,
+          "abandoned": 8361,
+          "served_share": 0.9665982198501094,
+          "abandon_rate": 0.033401780149890536,
+          "served_mean_wait": 0.6347286206769747,
+          "served_se": 5.152825088731673e-06,
+          "p_served_gt15": 0.0,
+          "abandon_mean_waited": 1.522682644849278,
+          "mean_waiting_count": 1.8478545889942293
+        },
+        {
+          "n_arrivals": 249976,
+          "served": 240735,
+          "abandoned": 9241,
+          "served_share": 0.9630324511153071,
+          "abandon_rate": 0.03696754888469293,
+          "served_mean_wait": 0.7162963259164407,
+          "served_se": 5.609490907399187e-06,
+          "p_served_gt15": 1.2461835628388062e-05,
+          "abandon_mean_waited": 1.5949837916579075,
+          "mean_waiting_count": 2.0797170048392486
+        }
+      ]
+    }
+  },
+  "peak_scenarios": [
+    {
+      "demand_multiplier": 0.8,
+      "baseline": {
+        "rho": 0.6672959671022648,
+        "stable": true,
+        "wq_min": 8.21398393974246e-05,
+        "total_pickup_max_mean": 11.60863707569888
+      },
+      "after_avg_drop": {
+        "rho": 0.7582908717071192,
+        "stable": true,
+        "wq_min": 0.011405472811920133,
+        "total_pickup_max_mean": 11.619960408671401
+      }
+    },
+    {
+      "demand_multiplier": 0.9,
+      "baseline": {
+        "rho": 0.7507079629900479,
+        "stable": true,
+        "wq_min": 0.004548023694811837,
+        "total_pickup_max_mean": 11.613102959554293
+      },
+      "after_avg_drop": {
+        "rho": 0.8530772306705091,
+        "stable": true,
+        "wq_min": 0.22864341079503017,
+        "total_pickup_max_mean": 11.837198346654512
+      }
+    },
+    {
+      "demand_multiplier": 1.0,
+      "baseline": {
+        "rho": 0.834119958877831,
+        "stable": true,
+        "wq_min": 0.0914450641405178,
+        "total_pickup_max_mean": 11.7
+      },
+      "after_avg_drop": {
+        "rho": 0.947863589633899,
+        "stable": true,
+        "wq_min": 3.367445064140537,
+        "total_pickup_max_mean": 14.976000000000019
+      }
+    },
+    {
+      "demand_multiplier": 1.05,
+      "baseline": {
+        "rho": 0.8758259568217226,
+        "stable": true,
+        "wq_min": 0.3229827778968538,
+        "total_pickup_max_mean": 11.931537713756336
+      },
+      "after_avg_drop": {
+        "rho": 0.995256769115594,
+        "stable": true,
+        "wq_min": 68.04349605181274,
+        "total_pickup_max_mean": 79.65205098767223
+      }
+    },
+    {
+      "demand_multiplier": 1.1,
+      "baseline": {
+        "rho": 0.9175319547656141,
+        "stable": true,
+        "wq_min": 1.0859428771038329,
+        "total_pickup_max_mean": 12.694497812963315
+      },
+      "after_avg_drop": {
+        "rho": 1.0426499485972889,
+        "stable": false,
+        "wq_min": null,
+        "total_pickup_max_mean": null
+      }
+    },
+    {
+      "demand_multiplier": 1.15,
+      "baseline": {
+        "rho": 0.9592379527095056,
+        "stable": true,
+        "wq_min": 4.274738822039093,
+        "total_pickup_max_mean": 15.883293757898574
+      },
+      "after_avg_drop": {
+        "rho": 1.0900431280789837,
+        "stable": false,
+        "wq_min": null,
+        "total_pickup_max_mean": null
+      }
+    },
+    {
+      "demand_multiplier": 1.2,
+      "baseline": {
+        "rho": 1.0009439506533973,
+        "stable": false,
+        "wq_min": null,
+        "total_pickup_max_mean": null
+      },
+      "after_avg_drop": {
+        "rho": 1.1374363075606788,
+        "stable": false,
+        "wq_min": null,
+        "total_pickup_max_mean": null
+      }
+    }
+  ]
+}
