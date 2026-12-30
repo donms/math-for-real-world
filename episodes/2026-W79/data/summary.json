@@ -1,0 +1,148 @@
+{
+  "policy_period": "official separate-or-combine policy through 2027-12-31",
+  "headline": {
+    "B": 100000,
+    "monthly_equivalent": 8333.333333333334,
+    "monthly_rate": 0.1,
+    "monthly_quick_deduction": 210,
+    "tax": 9790.0,
+    "net": 90210.0,
+    "effective_tax_rate": 0.0979
+  },
+  "first_cliff": {
+    "B_lo": 36000,
+    "B_hi": 36001,
+    "net_lo": 34920.0,
+    "net_hi": 32610.9,
+    "net_loss": 2309.0999999999985,
+    "blind_zone": [
+      36000,
+      38566.666666666664
+    ],
+    "width": 2566.6666666666642
+  },
+  "cliffs": [
+    {
+      "gross_boundary": 36000,
+      "net_at_boundary": 34920.0,
+      "tax_at_boundary": 1080.0,
+      "net_at_boundary_plus_1": 32610.9,
+      "tax_at_boundary_plus_1": 3390.1000000000004,
+      "net_loss_at_plus_1": 2309.0999999999985,
+      "tax_jump_for_1_yuan": 2310.1000000000004,
+      "next_rate": 0.1,
+      "next_monthly_quick_deduction": 210,
+      "net_recovery_gross": 38566.666666666664,
+      "blind_zone_width": 2566.6666666666642
+    },
+    {
+      "gross_boundary": 144000,
+      "net_at_boundary": 129810.0,
+      "tax_at_boundary": 14190.0,
+      "net_at_boundary_plus_1": 116610.8,
+      "tax_at_boundary_plus_1": 27390.2,
+      "net_loss_at_plus_1": 13199.199999999997,
+      "tax_jump_for_1_yuan": 13200.2,
+      "next_rate": 0.2,
+      "next_monthly_quick_deduction": 1410,
+      "net_recovery_gross": 160500.0,
+      "blind_zone_width": 16500.0
+    },
+    {
+      "gross_boundary": 300000,
+      "net_at_boundary": 241410.0,
+      "tax_at_boundary": 58590.0,
+      "net_at_boundary_plus_1": 227660.75,
+      "tax_at_boundary_plus_1": 72340.25,
+      "net_loss_at_plus_1": 13749.25,
+      "tax_jump_for_1_yuan": 13750.25,
+      "next_rate": 0.25,
+      "next_monthly_quick_deduction": 2660,
+      "net_recovery_gross": 318333.3333333333,
+      "blind_zone_width": 18333.333333333314
+    },
+    {
+      "gross_boundary": 420000,
+      "net_at_boundary": 317660.0,
+      "tax_at_boundary": 102340.0,
+      "net_at_boundary_plus_1": 298410.69999999995,
+      "tax_at_boundary_plus_1": 121590.29999999999,
+      "net_loss_at_plus_1": 19249.300000000047,
+      "tax_jump_for_1_yuan": 19250.29999999999,
+      "next_rate": 0.3,
+      "next_monthly_quick_deduction": 4410,
+      "net_recovery_gross": 447500.0,
+      "blind_zone_width": 27500.0
+    },
+    {
+      "gross_boundary": 660000,
+      "net_at_boundary": 466410.0,
+      "tax_at_boundary": 193590.0,
+      "net_at_boundary_plus_1": 436160.65,
+      "tax_at_boundary_plus_1": 223840.34999999998,
+      "net_loss_at_plus_1": 30249.349999999977,
+      "tax_jump_for_1_yuan": 30250.349999999977,
+      "next_rate": 0.35,
+      "next_monthly_quick_deduction": 7160,
+      "net_recovery_gross": 706538.4615384615,
+      "blind_zone_width": 46538.4615384615
+    },
+    {
+      "gross_boundary": 960000,
+      "net_at_boundary": 631160.0,
+      "tax_at_boundary": 328840.0,
+      "net_at_boundary_plus_1": 543160.55,
+      "tax_at_boundary_plus_1": 416840.45,
+      "net_loss_at_plus_1": 87999.44999999995,
+      "tax_jump_for_1_yuan": 88000.45000000001,
+      "next_rate": 0.45,
+      "next_monthly_quick_deduction": 15160,
+      "net_recovery_gross": 1120000.0,
+      "blind_zone_width": 160000.0
+    }
+  ],
+  "choice_B100k": {
+    "combined_better_for_Y_below": 33000,
+    "separate_better_for_Y_above": 33000,
+    "dense_sign_changes": [
+      {
+        "Y_around": 33000.0,
+        "before": -0.06999999999788997,
+        "after": 0.0
+      },
+      {
+        "Y_around": 33001.0,
+        "before": 0.0,
+        "after": 0.06999999999970896
+      }
+    ],
+    "Y20000": {
+      "combined_total": 9480.0,
+      "separate_total": 10390.0,
+      "combined_saves": -910.0
+    },
+    "Y0": {
+      "combined_total": 7480.0,
+      "separate_total": 9790.0,
+      "combined_saves": -2310.0
+    }
+  },
+  "method_example_at_Y20000": {
+    "B36000": {
+      "combined_total": 3080.0,
+      "separate_total": 1680.0,
+      "choice": "separate"
+    },
+    "B36001": {
+      "combined_total": 3080.1000000000004,
+      "separate_total": 3990.1000000000004,
+      "choice": "combined"
+    }
+  },
+  "notes": [
+    "Annual comprehensive taxable income Y is after basic deduction 60,000, social insurance and special additional/other deductions. Never call it gross salary.",
+    "Tax amounts are central illustrative calculations for a resident individual with one qualifying annual one-time bonus; not individual tax advice.",
+    "Separate tax can be used once per tax year. Eligibility, withholding and annual reconciliation options depend on official rules and tax authority.",
+    "Blind zone exists in separately computed bonus net; combined schedule is continuous. The optimal choice map is not monotone in B because cliffs create pockets where combined becomes cheaper again."
+  ]
+}

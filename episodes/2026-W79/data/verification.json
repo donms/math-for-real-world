@@ -1,0 +1,10 @@
+{
+  "headline_tax": 9790,
+  "headline_net": 90210,
+  "first_cliff_net_loss": 2309.1,
+  "blind_zone_upper": 38566.6666666667,
+  "B100k_Y20k_combined_tax": 9480,
+  "combined_save_vs_separate": 910,
+  "method_flip_at_B36001": true,
+  "all_passed": true
+}
