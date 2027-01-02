@@ -1,0 +1,112 @@
+{
+  "as_of": "2027-01-01",
+  "calendar": {
+    "spring_travel": {
+      "start": "2027-01-22",
+      "end": "2027-03-02",
+      "days": 40,
+      "note": "长沙市雨花区2027年春运工作方案明确为1月22日至3月2日，40天。",
+      "days_recomputed": 40,
+      "start_weekday": "Friday"
+    },
+    "spring_holiday": {
+      "start": "2027-02-05",
+      "end": "2027-02-13",
+      "days": 9,
+      "note": "国务院办公厅通知：2月5日（除夕，周五）至13日（正月初八，周六）放假调休；1月31日、2月14日上班。",
+      "days_recomputed": 9,
+      "start_weekday": "Friday"
+    }
+  },
+  "reservation_timeline": {
+    "example_travel_date": "2027-02-06",
+    "example_weekday": "Saturday",
+    "submit_start": "2027-01-07",
+    "submit_end": "2027-01-20",
+    "fulfil_start": "2027-01-17",
+    "fulfil_end": "2027-01-21",
+    "normal_presale_open": "2027-01-23",
+    "transition_start": "2027-01-01",
+    "transition_end": "2027-01-06",
+    "transition_first_travel_date": "2027-01-22",
+    "submit_window_days_inclusive": 14,
+    "fulfil_window_days_inclusive": 5,
+    "overlap_days_inclusive": 4,
+    "days_of_signal_before_first_fulfilment": 10,
+    "request_open_days_before_normal_presale": 16,
+    "earliest_confirmation_days_before_normal_presale": 6,
+    "latest_confirmation_days_before_normal_presale": 2,
+    "normal_presale_days_including_travel_day": 15,
+    "transition_case": {
+      "travel_date": "2027-01-22",
+      "travel_weekday": "Friday",
+      "service_start": "2027-01-01",
+      "nominal_submit_start_D30": "2026-12-23",
+      "substantive_submit_start": "2027-01-01",
+      "substantive_submit_end": "2027-01-06",
+      "nominal_submit_end_D17": "2027-01-05",
+      "transition_period_end": "2027-01-06",
+      "submit_window_days_inclusive": 6,
+      "fulfil_start": "2027-01-02",
+      "fulfil_end": "2027-01-06",
+      "fulfil_window_days_inclusive": 5,
+      "overlap_days_inclusive": 5,
+      "days_of_signal_before_first_fulfilment": 1,
+      "nominal_D30_start_days_unavailable": 9,
+      "normal_presale_open": "2027-01-08",
+      "earliest_confirmation_days_before_normal_presale": 6,
+      "latest_confirmation_days_before_normal_presale": 2,
+      "note": "过渡期公告称1月1日至6日可预约1月22日及以后车票。主表按过渡期全段（1月1—6日）记；若严格再套常规D-17上限，1月22日的提交截止为1月5日。"
+    }
+  },
+  "capacity_caps": {
+    "reservation": {
+      "pending_orders_per_account": 3,
+      "preference_items_per_order": 5,
+      "max_precise_items": 9,
+      "max_fuzzy_items": 6,
+      "max_preference_items": 15,
+      "max_passenger_order_slots": 57
+    },
+    "waitlist_current_2027_01_01": {
+      "pending_orders_per_account": 6,
+      "max_train_date_combinations_per_order": 10,
+      "max_train_date_combinations_per_account": 60,
+      "max_travel_date_slots_per_account": 18,
+      "max_passenger_order_slots": 114,
+      "night_23_to_05_fulfilment_default": false,
+      "associated_group_max_orders": 6
+    },
+    "waitlist_previous_rule": {
+      "pending_orders_per_account": 6,
+      "max_train_date_combinations_per_order": 60,
+      "max_train_date_combinations_per_account": 360
+    },
+    "waitlist_combination_reduction": {
+      "old": 360,
+      "new": 60,
+      "reduction_fraction": 0.833333
+    }
+  },
+  "historical_2026": {
+    "rail_passengers_yi": 5.38,
+    "rail_growth_pct": 4.8,
+    "national_cross_region_yi": 94.1,
+    "national_growth_pct": 4.3,
+    "waitlist_fulfilment_pct": 74.4,
+    "peak_single_day_ticket_sales_million": 23.115,
+    "peak_ticket_sales_date": "2026-02-09",
+    "daily_average_trains": 12861,
+    "single_day_max_trains": 14037,
+    "note": "2026年春运40天的完整历史数据，不是2027年预测；候补74.4%是旧规则下的总体兑现率。"
+  },
+  "assertions": [
+    "2027 Spring Festival travel is 40 days (Jan 22-Mar 2).",
+    "2027 Spring Festival holiday is 9 days (Feb 5-13).",
+    "Example travel date Feb 6: reservation submission Jan 7-20, fulfilment Jan 17-21.",
+    "Transition example Jan 22: nominal D-30 start Dec 23, 2026 is unavailable; substantive submission Jan 1-6 (6 days), fulfilment Jan 2-6.",
+    "Normal 15-day presale opens Jan 23 (inclusive of travel day), two days after the latest reservation result; Jan 22 is between them.",
+    "Reservation caps: 3 orders x 5 preference items = 15; 3 x 19 passenger-order slots = 57.",
+    "Waitlist after 2027-01-01 optimization: 6 orders x 10 train-date combinations = 60 per account, down from 360."
+  ]
+}

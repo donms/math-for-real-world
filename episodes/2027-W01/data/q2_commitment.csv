@@ -1,0 +1,4 @@
+channel,orders_per_account,precise_per_order,fuzzy_per_order,preference_slots_per_order,precise_per_account,fuzzy_per_account,preference_slots_per_account,travel_dates_per_order,travel_date_slots_per_account,passengers_per_order,passenger_order_slots_per_account,combinations_per_order,combinations_per_account
+reservation,3,3,2,5,9,6,15,2,6,19,57,,
+waitlist_new,6,,,,,,,3,18,19,114,10,60
+waitlist_old,6,,,,,,,3,,,,60,360

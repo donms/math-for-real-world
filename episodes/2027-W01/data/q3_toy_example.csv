@@ -1,0 +1,5 @@
+policy,passengers,long_pax,short_pax,seat_segments,segment_loads
+fcfs,300,0,300,300,"[100, 100, 100]"
+long_first,180,60,120,300,"[100, 100, 100]"
+max_passengers,300,0,300,300,"[100, 100, 100]"
+max_seat_segments,300,0,300,300,"[100, 100, 100]"
